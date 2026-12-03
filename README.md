@@ -11,15 +11,6 @@ The project focuses on understanding **Feistel networks, modular arithmetic, key
 ## 🌐 Languages
 
 - [English](README.md)
-- [فارسی](README.fa.md)
-- [Français](README.fr.md)
-- [العربية](README.ar.md)
-- [Español](README.es.md)
-- [中文](README.zh-CN.md)
-- [हिन्दी](README.hi.md)
-- [Português](README.pt.md)
-
----
 
 ## Overview
 
